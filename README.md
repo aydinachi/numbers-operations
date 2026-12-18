@@ -19,7 +19,7 @@ You need the .NET 10 SDK. From the project folder, run:
 dotnet run 1
 ```
 
-The number after `--` is the initial value. If it is missing or is not a valid integer, the program displays a message and starts from `0`.
+The number after is the initial value. If it is missing or is not a valid integer, the program displays a message and starts from `0`.
 
 For example, starting from `1`, entering `increment`, `increment`, `increment`, `double`, `undo`, `undo` produces `2`, `3`, `4`, `8`, `4`, `3`.
 
