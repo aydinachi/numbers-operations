@@ -8,7 +8,7 @@ namespace NumberOperations.Services
     class CommandHandler
     {
         private int number;
-        Stack<ICommand> commandHistory;
+        private Stack<ICommand> commandHistory;
         public CommandHandler(int number)
         {
             this.number = number;

@@ -16,7 +16,7 @@ Commands are not case-sensitive. An unknown or empty command displays a message 
 You need the .NET 10 SDK. From the project folder, run:
 
 ```powershell
-dotnet run -- 1
+dotnet run 1
 ```
 
 The number after `--` is the initial value. If it is missing or is not a valid integer, the program displays a message and starts from `0`.
